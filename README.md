@@ -545,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0213-house-robber-ii) |
 | [0233-number-of-digit-one](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0233-number-of-digit-one) |
+| [0338-counting-bits](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0392-is-subsequence) |
 | [0396-rotate-function](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0396-rotate-function) |
 | [0509-fibonacci-number](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0509-fibonacci-number) |
@@ -920,6 +921,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0389-find-the-difference) |
