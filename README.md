@@ -513,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3838-weighted-word-mapping](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
 | [3846-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/3846-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
@@ -1222,6 +1223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Quickselect
 |  |
 | ------- |
