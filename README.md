@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0459-repeated-substring-pattern](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0459-repeated-substring-pattern) |
 | [0504-base-7](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0504-base-7) |
 | [0520-detect-capital](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0520-detect-capital) |
 | [0541-reverse-string-ii](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0541-reverse-string-ii) |
@@ -1104,6 +1105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0459-repeated-substring-pattern) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Monotonic Stack
 |  |
@@ -1352,4 +1354,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0229-majority-element-ii) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Ramanujam-p/Leetcode_solutions/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
